@@ -8,7 +8,7 @@ Alongside that I build automations, workflows and tools, some for my own daily w
 
 These are tools I use in my own work, made public so you can see how I work and use them if they help.
 
-- **[AIspy](https://github.com/stevensmith-design/aispy)**: a second pair of eyes for your UX, UI and IA. Reviews a live site or app and gives you a report, an IA analysis and a before-and-after mock.
+- **[AIspy](https://github.com/stevensmith-design/claude-code-ux-review)**: a second pair of eyes for your UX, UI and IA. Reviews a live site or app and gives you a report, an IA analysis and a before-and-after mock.
 - **[OccupAI](https://github.com/stevensmith-design/occupai)**: a daily security check-in for people who build with AI, run by your own AI agent.
 - **[Agentic Design Kit](https://github.com/stevensmith-design/agentic-design-kit)**: eleven skills that help an AI agent design better.
 - **[Agentic Design Harness](https://github.com/stevensmith-design/agentic-design-harness)**: turns the design kit into an always-on design environment.
